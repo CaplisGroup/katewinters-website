@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Essays, poetry, and personal writing from Kate Winters.">
+<title>Kate Winters Creative — Essays, Poetry & Personal Writing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lovelight&display=swap" rel="stylesheet">
+<style>
+ :root {
+ --cream: #F5F1E9;
+ --parchment: #EDE8DC;
+ --charcoal: #1C1A16;
+ --charcoal-soft: #2E2B26;
+ --peacock: #1E3A42;
+ --peacock-bright: #264D57;
+ --peacock-mid: #264D57;
+ --mauve: #8B6E7A;
+ --mauve-light: #B89FAA;
+ --sage: #6B7C62;
+ --sage-light: #8FA384;
+ --blackberry: #3D1F35;
+ --blackberry-mid: #5A2D4E;
+ --peony: #C94F7A;
+ --peony-soft: #D87A9A;
+ --gold: #9A7A3A;
+ --gold-light: #C4A256;
+ --bg-primary: #F5F1E9;
+ --bg-secondary: #EDE8DC;
+ --bg-card: #FDFCF9;
+ --bg-elevated: #F0EBE0;
+ --bg-hover: #E4DDD0;
+ --bg-peacock-tint: #EBF0F0;
+ --bg-mauve-tint: #F2ECF0;
+ --bg-peony-tint: #FAECF1;
+ --bg-sage-tint: #EDF1EB;
+ --border-subtle: #DDD7CB;
+ --border-default: #C8C0B0;
+ --border-strong: #ADA49A;
+ --border-peony: #D4849E;
+ --border-peacock: #6A9AA4;
+ --text-primary: #1C1A16;
+ --text-secondary: #5A5449;
+ --text-tertiary: #9A9080;
+ --text-peacock: #1E3A42;
+ --text-mauve: #7A5E6A;
+ --text-peony: #B03C6A;
+ --radius-sm: 2px;
+ --radius-md: 5px;
+ --radius-lg: 10px;
+ --font-script: 'Lovelight', 'Dancing Script', cursive;
+ --font-serif: 'Cormorant Garamond', Georgia, serif;
+ --font-sans: 'Inter', system-ui, sans-serif;
+ }
+ * { box-sizing: border-box; margin: 0; padding: 0; }
+ html { font-family: var(--font-sans); color: var(--text-primary); background: var(--parchment); -webkit-font-smoothing: antialiased; }
+ body { min-height: 100vh; line-height: 1.6; }
+ .font-script { font-family: var(--font-script); }
+ .font-serif { font-family: var(--font-serif); }
+ .font-sans { font-family: var(--font-sans); }
+ .btn {
+ display: inline-flex; align-items: center; gap: 8px;
+ font-family: var(--font-sans); font-size: 11px; font-weight: 500;
+ letter-spacing: 0.16em; text-transform: uppercase;
+ padding: 10px 22px; cursor: pointer; border: none;
+ border-radius: var(--radius-sm); transition: all 0.2s ease;
+ text-decoration: none; white-space: nowrap;
+ }
+ .btn-primary { background: var(--peacock); color: var(--cream); }
+ .btn-primary:hover { background: var(--peacock-bright); }
+ .btn-peony { background: var(--peony); color: #fff; }
+ .btn-peony:hover { background: var(--peony-soft); }
+ .btn-ghost { background: transparent; color: var(--text-primary); border: 1px solid var(--border-default); }
+ .btn-ghost:hover { border-color: var(--border-strong); background: var(--bg-hover); }
+ .btn-ghost-dark { background: transparent; color: var(--cream); border: 1px solid rgba(245, 241, 233, 0.25); }
+ .btn-ghost-dark:hover { border-color: rgba(245, 241, 233, 0.4); background: rgba(245, 241, 233, 0.05); }
+ .btn-sm { padding: 6px 14px; font-size: 10px; }
+ .card { background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); padding: 24px; }
+ .site-nav-link {
+ font-size: 11px; font-weight: 400; letter-spacing: 0.14em;
+ text-transform: uppercase; color: var(--text-secondary);
+ text-decoration: none; font-family: var(--font-sans);
+ }
+ .site-nav-link:hover, .site-nav-link.active { color: var(--text-primary); }
+ ::-webkit-scrollbar { width: 5px; }
+ ::-webkit-scrollbar-track { background: transparent; }
+ ::-webkit-scrollbar-thumb { background: var(--border-default); border-radius: 3px; }
+ @media (max-width: 768px) {
+ .hero-script { font-size: 52px !important; }
+ .featured-grid { grid-template-columns: 1fr !important; }
+ .article-grid { grid-template-columns: 1fr !important; }
+ .footer-grid { grid-template-columns: 1fr 1fr !important; }
+ .nav-links { display: none !important; }
+ }
+</style>
+</head>
+<body>
+
+<!-- Header / Nav -->
+<header style="background: var(--bg-card); border-bottom: 1px solid var(--border-subtle);">
+ <div style="max-width: 1200px; margin: 0 auto; padding: 18px 36px; display: flex; align-items: center; justify-content: space-between;">
+ <div>
+ <div style="font-family: var(--font-script); font-size: 32px; color: var(--charcoal); line-height: 1;">kate winters</div>
+ <div style="font-family: var(--font-serif); font-weight: 300; letter-spacing: 0.3em; font-size: 9px; text-transform: uppercase; color: var(--text-tertiary); margin-top: 2px;">Creative</div>
+ </div>
+ <nav class="nav-links" style="display: flex; gap: 28px; align-items: center;">
+ <a href="/writing" class="site-nav-link active">Writing</a>
+ <a href="/essays" class="site-nav-link">Essays</a>
+ <a href="/poetry" class="site-nav-link">Poetry</a>
+ <a href="/about" class="site-nav-link">About</a>
+ <a href="/subscribe" class="btn btn-primary btn-sm">Subscribe</a>
+ </nav>
+ </div>
+</header>
+
+<!-- Hero -->
+<section style="padding: 72px 32px; background: linear-gradient(160deg, var(--peacock) 0%, #172E35 60%, var(--blackberry) 100%); text-align: center; position: relative; overflow: hidden;">
+ <div style="position: absolute; top: -60px; right: -60px; width: 280px; height: 280px; background: radial-gradient(circle, rgba(201,79,122,0.2) 0%, transparent 70%);"></div>
+ <div style="position: absolute; bottom: -40px; left: -40px; width: 200px; height: 200px; background: radial-gradient(circle, rgba(107,124,98,0.25) 0%, transparent 70%);"></div>
+ <div style="font-family: var(--font-sans); font-size: 10px; font-weight: 400; letter-spacing: 0.28em; text-transform: uppercase; color: var(--mauve-light); margin-bottom: 20px; position: relative; z-index: 1;">Essays · Poetry · Personal Writing</div>
+ <div class="hero-script" style="font-family: var(--font-script); font-size: 72px; color: var(--cream); line-height: 1.05; margin-bottom: 18px; position: relative; z-index: 1;">kate winters</div>
+ <div style="width: 60px; height: 0.5px; background: var(--peony); opacity: 0.6; margin: 0 auto 28px; position: relative; z-index: 1;"></div>
+ <div style="font-family: var(--font-serif); font-size: 17px; font-weight: 300; font-style: italic; color: rgba(245,241,233,0.65); line-height: 1.7; max-width: 400px; margin: 0 auto 32px; position: relative; z-index: 1;">Writing that holds space for the in-between — the moments we almost miss and the ones we carry forever.</div>
+ <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; position: relative; z-index: 1;">
+ <a href="/writing" class="btn btn-peony">Read the Latest</a>
+ <a href="/writing" class="btn btn-ghost-dark">Browse All Writing</a>
+ </div>
+</section>
+
+<!-- Featured Piece -->
+<section style="max-width: 1200px; margin: 0 auto; padding: 64px 36px; border-bottom: 1px solid var(--border-subtle);">
+ <div style="font-family: var(--font-sans); font-size: 10px; font-weight: 400; letter-spacing: 0.26em; text-transform: uppercase; color: var(--text-tertiary); margin-bottom: 24px;">Featured</div>
+ <div class="featured-grid" style="display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; align-items: center;">
+ <div>
+ <div style="font-size: 9px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: var(--sage); margin-bottom: 10px; font-family: var(--font-sans);">Personal Essay</div>
+ <h2 style="font-family: var(--font-serif); font-size: 32px; font-weight: 300; color: var(--text-primary); line-height: 1.2; margin-bottom: 12px;">The Sunday I Forgot to Be Sad</h2>
+ <div style="font-size: 11px; color: var(--text-tertiary); margin-bottom: 16px; font-family: var(--font-sans);">Kate Winters · May 12, 2026 · 6 min read</div>
+ <p style="font-family: var(--font-serif); font-size: 16px; font-weight: 300; line-height: 1.8; color: var(--text-secondary); margin-bottom: 24px;">There are days when grief takes a day off. Not because the weight has lifted, but because some other small thing — a pot of coffee that brewed just right, a dog doing something ridiculous, the particular slant of morning light — pulls you back into the living world for a few hours…</p>
+ <a href="/writing/the-sunday-i-forgot-to-be-sad" class="btn btn-primary" style="font-size: 10px; padding: 8px 18px;">Read Full Piece →</a>
+ </div>
+ <div style="background: linear-gradient(150deg, var(--peacock), var(--blackberry)); border-radius: var(--radius-lg); height: 260px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden;">
+ <div style="position: absolute; top: -20px; right: -20px; width: 120px; height: 120px; background: radial-gradient(circle, rgba(201,79,122,0.3), transparent 65%);"></div>
+ <span style="font-family: var(--font-script); font-size: 64px; color: rgba(245,241,233,0.12);">kw</span>
+ </div>
+ </div>
+</section>
+
+<!-- Recent Writing -->
+<section style="max-width: 1200px; margin: 0 auto; padding: 56px 36px;">
+ <div style="display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 32px;">
+ <div>
+ <div style="font-family: var(--font-sans); font-size: 10px; font-weight: 400; letter-spacing: 0.26em; text-transform: uppercase; color: var(--text-tertiary); margin-bottom: 6px;">Recent Writing</div>
+ <h2 style="font-family: var(--font-serif); font-size: 28px; font-weight: 300; color: var(--text-primary); line-height: 1.2;">From the Archive</h2>
+ </div>
+ <a href="/writing" class="site-nav-link" style="font-size: 10px;">View All →</a>
+ </div>
+
+ <div class="article-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;">
+ <!-- Card 1 -->
+ <article style="background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); overflow: hidden; transition: box-shadow 0.2s;">
+ <div style="padding: 26px 26px 0;">
+ <div style="font-family: var(--font-sans); font-size: 9px; font-weight: 500; letter-spacing: 0.24em; text-transform: uppercase; color: var(--sage); margin-bottom: 10px;">Essay</div>
+ <h3 style="font-family: var(--font-serif); font-size: 21px; font-weight: 400; line-height: 1.3; color: var(--text-primary); margin-bottom: 10px;">On Rereading Books You No Longer Are</h3>
+ <div style="font-family: var(--font-sans); font-size: 11px; color: var(--text-tertiary); margin-bottom: 14px; letter-spacing: 0.04em;">Apr 10 · 8 min</div>
+ <p style="font-family: var(--font-serif); font-size: 16px; font-weight: 300; line-height: 1.8; color: var(--text-secondary);">I found my old copy of The Bell Jar in a box I wasn't ready to open…</p>
+ </div>
+ <div style="height: 80px; background: linear-gradient(0deg, var(--bg-card) 30%, transparent 100%); margin-top: -80px; position: relative;"></div>
+ <div style="padding: 14px 26px 22px; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--border-subtle);">
+ <span style="display: inline-flex; align-items: center; gap: 6px; font-size: 9px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; padding: 3px 8px; border-radius: 100px; border: 1px solid var(--border-peony); color: var(--text-peony); background: var(--bg-peony-tint); font-family: var(--font-sans);">
+ <span style="width: 5px; height: 5px; border-radius: 50%; background: var(--peony);"></span>
+ Members Only
+ </span>
+ <a href="/writing/on-rereading-books-you-no-longer-are" style="font-family: var(--font-sans); font-size: 10px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: var(--peacock); text-decoration: none;">Read Full Piece →</a>
+ </div>
+ </article>
+
+ <!-- Card 2 -->
+ <article style="background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); overflow: hidden; transition: box-shadow 0.2s;">
+ <div style="padding: 26px 26px 0;">
+ <div style="font-family: var(--font-sans); font-size: 9px; font-weight: 500; letter-spacing: 0.24em; text-transform: uppercase; color: var(--mauve); margin-bottom: 10px;">Poetry</div>
+ <h3 style="font-family: var(--font-serif); font-size: 21px; font-weight: 400; line-height: 1.3; color: var(--text-primary); margin-bottom: 10px;">Cartography of a Tuesday Afternoon</h3>
+ <div style="font-family: var(--font-sans); font-size: 11px; color: var(--text-tertiary); margin-bottom: 14px; letter-spacing: 0.04em;">Apr 28 · 2 min</div>
+ <p style="font-family: var(--font-serif); font-size: 16px; font-style: italic; font-weight: 300; line-height: 2; color: var(--text-secondary);">
+ the coffee cools before I remember it,<br>
+ which is another way of saying<br>
+ I was somewhere else —<br>
+ not lost, just…
+ </p>
+ </div>
+ <div style="height: 80px; background: linear-gradient(0deg, var(--bg-card) 30%, transparent 100%); margin-top: -80px; position: relative;"></div>
+ <div style="padding: 14px 26px 22px; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--border-subtle);">
+ <span style="display: inline-flex; align-items: center; gap: 6px; font-size: 9px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; padding: 3px 8px; border-radius: 100px; border: 1px solid var(--border-peony); color: var(--text-peony); background: var(--bg-peony-tint); font-family: var(--font-sans);">
+ <span style="width: 5px; height: 5px; border-radius: 50%; background: var(--peony);"></span>
+ Members Only
+ </span>
+ <a href="/writing/cartography-of-a-tuesday-afternoon" style="font-family: var(--font-sans); font-size: 10px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: var(--peacock); text-decoration: none;">Read Full Piece →</a>
+ </div>
+ </article>
+
+ <!-- Card 3 -->
+ <article style="background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); overflow: hidden; transition: box-shadow 0.2s;">
+ <div style="padding: 26px 26px 0;">
+ <div style="font-family: var(--font-sans); font-size: 9px; font-weight: 500; letter-spacing: 0.24em; text-transform: uppercase; color: var(--sage); margin-bottom: 10px;">Essay</div>
+ <h3 style="font-family: var(--font-serif); font-size: 21px; font-weight: 400; line-height: 1.3; color: var(--text-primary); margin-bottom: 10px;">What I Mean When I Say I'm Fine</h3>
+ <div style="font-family: var(--font-sans); font-size: 11px; color: var(--text-tertiary); margin-bottom: 14px; letter-spacing: 0.04em;">Mar 22 · 5 min</div>
+ <p style="font-family: var(--font-serif); font-size: 16px; font-weight: 300; line-height: 1.8; color: var(--text-secondary);">Fine is a word that does a lot of heavy lifting in a day…</p>
+ </div>
+ <div style="height: 80px; background: linear-gradient(0deg, var(--bg-card) 30%, transparent 100%); margin-top: -80px; position: relative;"></div>
+ <div style="padding: 14px 26px 22px; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--border-subtle);">
+ <span style="display: inline-flex; align-items: center; gap: 6px; font-size: 9px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; padding: 3px 8px; border-radius: 100px; border: 1px solid var(--sage); color: var(--sage); background: var(--bg-sage-tint); font-family: var(--font-sans);">
+ <span style="width: 5px; height: 5px; border-radius: 50%; background: var(--sage);"></span>
+ Free to Read
+ </span>
+ <a href="/writing/what-i-mean-when-i-say-im-fine" style="font-family: var(--font-sans); font-size: 10px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: var(--peacock); text-decoration: none;">Read Full Piece →</a>
+ </div>
+ </article>
+ </div>
+</section>
+
+<!-- Email Capture -->
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 36px 56px;">
+ <div style="background: var(--bg-elevated); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); padding: 32px 36px; display: flex; align-items: center; justify-content: space-between; gap: 32px; flex-wrap: wrap;">
+ <div>
+ <div style="font-family: var(--font-serif); font-size: 22px; font-weight: 300; color: var(--text-primary); margin-bottom: 4px;">Stay in the pages.</div>
+ <div style="font-family: var(--font-serif); font-size: 14px; font-style: italic; font-weight: 300; color: var(--text-secondary);">New pieces delivered when they're ready — no schedule, no noise.</div>
+ </div>
+ <form style="display: flex; gap: 8px;" action="/api/subscribe" method="POST">
+ <input type="email" name="email" placeholder="your@email.com" required style="background: var(--bg-card); border: 1px solid var(--border-mid); border-radius: var(--radius-sm); padding: 10px 16px; font-family: var(--font-sans); font-size: 13px; color: var(--text-primary); outline: none; width: 240px;">
+ <button type="submit" class="btn btn-primary" style="font-size: 10px; padding: 8px 18px;">Subscribe Free</button>
+ </form>
+ </div>
+</section>
+
+<!-- Footer -->
+<footer style="background: var(--charcoal); padding: 48px 36px 0;">
+ <div class="footer-grid" style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 32px; padding-bottom: 40px;">
+ <div>
+ <div style="font-family: var(--font-script); font-size: 32px; color: var(--cream); line-height: 1; margin-bottom: 10px;">kate winters</div>
+ <p style="font-family: var(--font-serif); font-size: 13px; font-style: italic; font-weight: 300; color: rgba(245,241,233,0.45); line-height: 1.6;">Essays, poetry, and personal writing from the quiet corners of an ordinary life.</p>
+ </div>
+ <div>
+ <div style="font-size: 9px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(245,241,233,0.3); margin-bottom: 14px; font-family: var(--font-sans);">Writing</div>
+ <a href="/writing" style="display: block; font-size: 12px; color: rgba(245,241,233,0.55); margin-bottom: 8px; font-family: var(--font-sans); text-decoration: none;">All Writing</a>
+ <a href="/essays" style="display: block; font-size: 12px; color: rgba(245,241,233,0.55); margin-bottom: 8px; font-family: var(--font-sans); text-decoration: none;">Essays</a>
+ <a href="/poetry" style="display: block; font-size: 12px; color: rgba(245,241,233,0.55); margin-bottom: 8px; font-family: var(--font-sans); text-decoration: none;">Poetry</a>
+ <a href="/personal" style="display: block; font-size: 12px; color: rgba(245,241,233,0.55); margin-bottom: 8px; font-family: var(--font-sans); text-decoration: none;">Personal</a>
+ </div>
+ <div>
+ <div style="font-size: 9px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(245,241,233,0.3); margin-bottom: 14px; font-family: var(--font-sans);">About</div>
+ <a href="/about" style="display: block; font-size: 12px; color: rgba(245,241,233,0.55); margin-bottom: 8px; font-family: var(--font-sans); text-decoration: none;">About Kate</a>
+ <a href="/contact" style="display: block; font-size: 12px; color: rgba(245,241,233,0.55); margin-bottom: 8px; font-family: var(--font-sans); text-decoration: none;">Contact</a>
+ <a href="/subscribe" style="display: block; font-size: 12px; color: rgba(245,241,233,0.55); margin-bottom: 8px; font-family: var(--font-sans); text-decoration: none;">Subscribe</a>
+ </div>
+ <div>
+ <div style="font-size: 9px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(245,241,233,0.3); margin-bottom: 14px; font-family: var(--font-sans);">Legal</div>
+ <a href="/privacy" style="display: block; font-size: 12px; color: rgba(245,241,233,0.55); margin-bottom: 8px; font-family: var(--font-sans); text-decoration: none;">Privacy Policy</a>
+ <a href="/terms" style="display: block; font-size: 12px; color: rgba(245,241,233,0.55); margin-bottom: 8px; font-family: var(--font-sans); text-decoration: none;">Terms of Service</a>
+ </div>
+ </div>
+ <div style="background: rgba(0,0,0,0.2); padding: 16px 36px; display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto;">
+ <span style="font-size: 11px; color: rgba(245,241,233,0.25); font-family: var(--font-sans);">© 2026 Kate Winters Creative. All rights reserved.</span>
+ <span style="font-size: 11px; color: rgba(245,241,233,0.25); font-family: var(--font-sans);">katewinterscreative.com</span>
+ </div>
+</footer>
+
+</body>
+</html>
